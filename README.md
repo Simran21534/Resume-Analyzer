@@ -42,6 +42,17 @@ Security
 
 API keys and private resume files are excluded using ".gitignore".
 
+## Project Demo
+
+### Screenshot 1
+![Resume Analyzer Demo 1](resume-analyzer-demo1.png)
+
+### Screenshot 2
+![Resume Analyzer Demo 2](resume-analyzer-demo2.png)
+
+### Screenshot 3
+![Resume Analyzer Demo 3](resume-analyzer-demo3.png)
+
 Author
 
 Simran Khatun
