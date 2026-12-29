@@ -1,29 +1,49 @@
-# AI Resume Analyzer
+AI Resume Analyzer
 
-An AI-powered Resume Analyzer built using Python,
-Streamlit and Google Gemini.
+An AI-powered Resume Analyzer built using Python, Streamlit, and Google Gemini AI.
 
-## Features
-- Upload resume in PDF format
-- Analyze resume against job descriptions
-- Calculate resume matching score
-- Identify matching and missing skills
-- Generate resume improvement suggestions
-- Download improvement report as PDF
+Project Overview
 
-## Technologies Used
+This application analyzes resumes against job descriptions and provides insights to help job seekers improve their resumes and ATS compatibility.
+
+Features
+
+- Upload PDF resumes.
+- Analyze resumes using Google Gemini AI.
+- Compare resumes with job descriptions.
+- Generate an overall matching score.
+- Identify matching and missing skills.
+- Provide actionable feedback.
+
+Technologies Used
+
 - Python
 - Streamlit
 - Google Gemini AI
-- Pandas
 - PyPDF
+- Pandas
+- Python-dotenv
 
-## How to Run
+How to Run
 
-1. Install dependencies:
-   pip install -r requirements.txt
+1. Clone this repository.
 
-2. Configure your Gemini API key in .env.
+2. Install dependencies:
+   
+   "pip install -r requirements.txt"
 
-3. Run the application:
-   streamlit run app.py
+3. Create a ".env" file and add your Gemini API key.
+
+4. Run the application:
+   
+   "streamlit run app.py"
+
+Security
+
+API keys and private resume files are excluded using ".gitignore".
+
+Author
+
+Simran Khatun
+
+GitHub: https://github.com/Simran21534
